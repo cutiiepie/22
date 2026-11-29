@@ -1,0 +1,346 @@
+header{
+    background-attachment:  #b50f0f;
+
+}
+.headd{
+     /* выстраивает логотип и телефон в одну строку */
+    display: flex;
+    flex-direction: row; 
+    gap: 100px;
+    margin: 0px;
+    justify-content: center;
+    align-items: center; 
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #b50f0f;
+    color: #f7f7f6;
+}
+
+nav {
+    /* ставит ссылки "меню" и "забронировать" в ряд */
+    display: flex;
+    gap: 30px; 
+}
+
+
+.Start img{
+    width: 100%;          
+    height: 500px;      
+    object-fit: cover;   
+    border-radius: 10px;   
+}
+.Start{
+    /* создает каркас из 12 колонок для баннера и текста */
+   display: grid;
+   gap: 20px;
+   height: 100vh;
+   grid-template-columns: repeat(12, 1fr);
+   grid-template-areas: 
+   "A A A A  A A A A  A A A A"
+   "B B B B  B B C C  C C C C"
+   "B B B B  B B C C  C C C C"; 
+
+}
+/* bo1-3 они становятся в эту сетку */
+.bo1{
+    grid-area: B;
+}
+.bo2{
+    grid-area: A;
+    justify-content: center;
+    display: flex;
+    
+}
+.bo3{
+    grid-area: C;
+    font-family: Impact, 'Arial Black', sans-serif;
+    font-size: clamp(50px, 6vw, 100px); 
+     font-weight: 900; 
+    
+}
+
+/* новинки */
+.neww{
+    /*делает сетку из 3 равных колонок для карточек товаров */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    flex-direction: row; 
+    gap: 20px;
+    justify-content: center;
+    align-items: center; 
+    margin: 100px;
+
+}
+.position{
+    /*выстраивает картинку, описание и цену в карточке друг под другом (в колонку) */
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px; 
+    
+    min-height: 650px; 
+}
+.position p{
+    font-size: 30px;
+}
+
+.position img {
+    width: 100%;          
+    height: 200px;         
+    object-fit: cover;   
+    border-radius: 10px;   
+}
+
+
+
+
+
+
+/* акцциии */
+.action{
+    /*  делит блок на 2 колонки */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    background-color: #fff;
+    padding: 30px;
+     border-radius: 20px;
+}
+
+.action img {
+    width: 100%; 
+    height: 250px; 
+    object-fit: cover; 
+    border-radius: 10px; 
+}
+
+.action p {
+    font-size: 35px;
+    font-weight: 500;
+}
+
+
+.menu{
+    /* выстраивает в одну строку */
+    display: flex;
+    flex-direction: row; 
+    gap: 100px;
+    justify-content: center;
+    align-items: center; 
+}
+a{
+    color: #f7f7f6;
+}
+
+body{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #f7f7f6;
+    
+}
+
+
+.tab {
+    margin-bottom: 20px;
+}
+
+
+.item {
+    /* делает точечни и по краям ставит цену и название */
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+
+.name {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.dots {
+    flex-grow: 1;
+    border-bottom: 2px dotted #999; 
+    margin: 0 15px; 
+    position: relative;
+    bottom: 5px; 
+}
+
+
+.taste {
+    font-size: 14px;
+    color: #666;
+    margin-top: 5px;
+}
+.otsek{
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 50px;
+    margin: 100px;
+}
+
+.forms {
+    background-color: #b50f0f; 
+    padding: 60px 20px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+
+.bron {
+    color: #ffffff;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px; 
+}
+
+
+.card {
+    /* выстраивает поля ввода друг под другом */
+    box-sizing: border-box;
+    background-color: #ffffff; 
+    border-radius: 20px; 
+    padding: 40px;
+    width: 100%;
+    max-width: 500px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); 
+    display: flex; 
+    flex-direction: column;
+    gap: 20px; 
+}
+
+
+.data {
+    
+    
+    /*ставит подпись и поле ввода друг под другом */
+    display: flex;
+    flex-direction: column; 
+    gap: 8px;
+}
+
+.data p {
+    margin: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+
+.data input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box; 
+}
+
+/* Кнопка */
+button {
+    padding: 15px;
+    background-color: #b50f0f; 
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #8a0b0b;
+}
+footer {
+    /* выравниет по центру */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: #b50f0f;
+    color: #f7f7f6;
+    margin-top: 50px;
+}
+
+@media (max-width: 1024px) {
+    .neww, .otsek {
+        margin: 40px 20px;
+    }
+
+    .neww {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .Start {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "A"
+            "B"
+            "C";
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .action {
+        grid-template-columns: 1fr;
+    }
+
+    .position p { font-size: 20px; }
+    .action p { font-size: 24px; }
+    .bo3 { font-size: 60px; }
+}
+
+
+@media (max-width: 768px) {
+    .headd {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .neww {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .position {
+        min-height: auto; 
+        width: 100%;
+    }
+
+    .otsek {
+        grid-template-columns: 1fr; 
+        gap: 20px;
+    }
+
+    .Start img {
+        height: 300px;
+    }
+    
+    .bo3 {
+        font-size: 40px; 
+        text-align: center;
+    }
+
+    .forms {
+        padding: 40px 15px;
+    }
+    
+    .card {
+        padding: 20px;
+    }
+}
